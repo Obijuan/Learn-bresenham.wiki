@@ -136,6 +136,14 @@ Vamos a ir viendo paso a paso cómo se realiza el algoritmo
 
 Los valores de $x_i$ los conocemos. Partimos de la columna $x_0$ (x=0), y nos vamos moviendo hacia las columnas de la derecha: $x_1$, $sx_2$ y $x_3$.  Es decir, vamos desde el origen hasta la coordenada x del punto final, que en este ejemplo es $x_f = x_3 = 3$
 
+El primer punto lo conocemos: el origen. Por tanto sabemos que:
+
+* $x_0=0$
+* $y_0=0$
+
+Este punto lo dibujamos: plot(x0, y0)
+
+
 
 
 🚧 TODO 🚧
