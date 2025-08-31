@@ -124,7 +124,7 @@ En esta figura se muestran los dos casos, con dos líneas distantas. En la prime
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img14-esencia.svg)  
 
-
+## Ejemplo
 
 🚧 TODO 🚧
 
