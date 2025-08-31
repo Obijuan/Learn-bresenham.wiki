@@ -392,6 +392,9 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img24-test.png)  
 
+Aquí hay más pruebas. Parece que el algoritmo funciona bastante bien
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img25-test.svg)  
 
 🚧 TODO 🚧
 * Seguir avanzando con el algoritmo para trabajar con aritmetica entera, y eliminar las divisiones
