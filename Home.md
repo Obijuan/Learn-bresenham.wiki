@@ -41,5 +41,8 @@ Estas son las 2 líneas mínimas que podemos construir. Las usaremos para hacer 
 
 Supongamos que tenemos una recta que parte del origen (0,0) hacia un punto final genérico $(x_f, y_f)$. Es una recta del primer cuadrante, que tiene una pendiente menor a 1 (ángulo menor de 45 grados)
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img07-math-recta.svg)  
+
+
 
 
