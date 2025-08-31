@@ -12,3 +12,10 @@ Aunque en las pantallas el origen está en la esquina superior izquierda, yo voy
 
 Voy a empezar dibujando algunos ejemplos
 
+Esta es una línea que va desde el pixe 1,1 al 11,6:
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-linea-pixels.svg)  
+
+Cuando hablamos de la coordenada de un pixel nos refereimos a la de su **centro**, y siempre será un número entero. El pixel (0,0) es el situado en el origien. PERO, si lo representamos matemáticamente, su centro está en realidad en (0.5, 0.5)
+
+
