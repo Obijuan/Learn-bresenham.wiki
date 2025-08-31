@@ -172,6 +172,12 @@ Lo Dibujamos: plot(x1,y1)
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img19-Ej1-paso1-1.svg)  
 
+El pixel a encender está en la columna siguiente: $x_2$
+
+* $x_2=2$
+
+El nuevo punto de decisión es $(x_2, y_1 + \frac{1}{2})$
+
 🚧 TODO 🚧
 
 
