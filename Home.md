@@ -203,6 +203,19 @@ El pixel a encender está en la columna siguiente: $x_3$
 
 El nuevo punto de decisión es ahora: $(x_3, y_2 + \frac{1}{2}) = (x_3, 1 + \frac{1}{2}) = (x_3, \frac{3}{2})$  
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img20-Ej1-paso2-2.svg)  
+
+Calculamos su distancia:
+
+* $F(x_3,\frac{3}{2}) = -3 + \frac{9}{2} = \frac{3}{2} > 0$. Como es **mayor a cero** sabemos que el siguiente pixel es el inferior, por lo tanto $y_3=1$
+
+### Paso 3
+
+* $x_3=3$
+* $y_3=1$
+
+Lo Dibujamos: plot(x3,y3)
+
 🚧 TODO 🚧
 
 
