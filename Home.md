@@ -39,5 +39,7 @@ Estas son las 2 líneas mínimas que podemos construir. Las usaremos para hacer 
 
 ## Principios matemáticos
 
-Supongamos que tenemos una recta que parte del origen (0,0) hacia un punto final genérico $(x_f, y_f)$
+Supongamos que tenemos una recta que parte del origen (0,0) hacia un punto final genérico $(x_f, y_f)$. Es una recta del primer cuadrante, que tiene una pendiente menor a 1 (ángulo menor de 45 grados)
+
+
 
