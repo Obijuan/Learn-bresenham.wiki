@@ -101,7 +101,13 @@ Lo que tenemos que determinar es dado un punto del sistema matemático (x,y), si
 
 Vamos a ver esto con más detalle
 
+El primer pixel está en el origen (0,0). Ahora pasamos a la siguiente columna: $x_1$. En esa columna SÓLO puede haber un pixel encendido. Bien el que está en $y_1=0$ (inferior) o bien el que está en $y_1=1$ (superior)
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img12-esencia.svg)  
+
+¿Cómo calcular cuál de ellos activar? Hay que calcularlo a partir de la **línea a dibujar**, cuya función de distancia F(x,y) conocemos
+
+El criterio para decidir es utilizar el **punto central que separa el pixel superior del inferior** en la columna $x_1=1$
 
 
 🚧 TODO 🚧
