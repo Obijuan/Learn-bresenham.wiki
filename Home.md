@@ -31,4 +31,7 @@ Para simplificar más empezaremos dibujando sólo líneas que parten del origen
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img04-linea-pixels-origen.svg)  
 
+Estas son las 2 líneas mínimas que podemos construir. Las usaremos para hacer pruebas y entender mejor el algoritmo
+
+
 
