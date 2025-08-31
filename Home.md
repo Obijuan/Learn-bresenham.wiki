@@ -109,6 +109,16 @@ El primer pixel está en el origen (0,0). Ahora pasamos a la siguiente columna: 
 
 El criterio para decidir es utilizar el **punto central que separa el pixel superior del inferior** en la columna $x_1=1$
 
+Este punto lo denominamos **punto de decisión** y geométricamente se encuentra en la posición $(x_1, \frac{1}{2})$
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img13-esencia.svg)  
+
+Aplicamos la función de distancia F(x,y) al punto de decisión. Es decir, calculamos $F(x_1, \frac{1}{2})$. Esto nos permite conocer si este punto está por **encima** de la línea o **por debajo**
+
+El criterio para saber el valor del pixel $y_1$, lo obtenemos mediante esta **regla de decisión**:
+
+* Si $F(x_1, \frac{1}{2})>0$, el punto de decisión está por encima de la línea. Esto significa que la línea está **por debajo** de este punto. Por tanto activamos el **pixel inferior**:  $y_1=0$
+* Si $F(x_1, \frac{1}{2})<0$, el punto de decisión está por debajo de la línea. Esto significa que la línea está **por encima** de este punto. Por tanto activamos el **pixel superior**:  $y_1=1$
 
 🚧 TODO 🚧
 
