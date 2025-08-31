@@ -151,8 +151,7 @@ El pixel a encender está en la columna siguiente: $x_1$
 
 Hay que determinar si el pixel que se activa es (x1, y0) (pixel inferior) o (x1, y0 + 1) (pixel superior)
 
-
-
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img17-Ej1-paso0-2.svg)  
 
 🚧 TODO 🚧
 
