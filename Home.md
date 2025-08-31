@@ -39,10 +39,14 @@ Estas son las 2 líneas mínimas que podemos construir. Las usaremos para hacer 
 
 ## Principios matemáticos
 
-Supongamos que tenemos una recta que parte del origen (0,0) hacia un punto final genérico $(x_f, y_f)$. Es una recta del primer cuadrante, que tiene una pendiente menor a 1 (ángulo menor de 45 grados)
+Supongamos que tenemos una recta que parte del origen (0,0) hacia un punto final genérico $(x_f, y_f)$. Es una recta del primer cuadrante, que tiene una pendiente menor a 1 (ángulo menor de 45 grados). Las coordenadas xf,yf son las típicas coordenadas matemáticas usadas para referencia un punto del plano. ¡NO se refiere a píxeles!
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img07-math-recta.svg)  
 
+Por ejemplo, el pixel (0,0) en realidad tiene su origen en las coordenadas matemáticas (0.5, 0.5)
 
+La recta tiene una propiedad llamada **pendiente**. Se define como el incremento de la altura partido por el incremento de la anchura. Pero como estamos trabajando con rectas que parten del origen, los incrementos los podemos sustituir directamente por el punto final:
+
+$$m=\frac{∆y}{∆x}=\frac{y_f}{x_f}$$
 
 
