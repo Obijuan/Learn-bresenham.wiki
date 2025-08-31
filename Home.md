@@ -126,7 +126,15 @@ En esta figura se muestran los dos casos, con dos líneas distantas. En la prime
 
 ## Ejemplo 1
 
-Vamos a hacer un ejemplo muy sencillo. Queremos dibujar la línea que termina en (3,1)
+Vamos a hacer un ejemplo muy sencillo. Queremos dibujar la línea que termina en (3,1). Este es el resultado final:
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img15-Ej1.svg)  
+
+Vamos a ir viendo paso a paso cómo se realiza el algoritmo
+
+### Paso 0
+
+Los valores de $x_i$ los conocemos. Partimos de la columna $x_0$ (x=0), y nos vamos moviendo hacia las columnas de la derecha: $x_1$, $sx_2$ y $x_3$.  Es decir, vamos desde el origen hasta la coordenada x del punto final, que en este ejemplo es $x_f = x_3 = 3$
 
 
 
