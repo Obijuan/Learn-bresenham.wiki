@@ -197,7 +197,11 @@ Lo Dibujamos: plot(x2,y2)
 
 Como ya sólo queda el último punto, sabemos que es el (3,1) y no hace falta hacer cálculos.. no obstante repetimos el procedimiento para fijar las ideas
 
-El nuevo punto de decisión es ahora: $(x_3, y_2 + \frac{1}{2}) = (x_3, 1 + \frac{1}{2}) = (x_3, \frac{3}{2}$
+El pixel a encender está en la columna siguiente: $x_3$
+
+* $x_3=3$
+
+El nuevo punto de decisión es ahora: $(x_3, y_2 + \frac{1}{2}) = (x_3, 1 + \frac{1}{2}) = (x_3, \frac{3}{2})$  
 
 🚧 TODO 🚧
 
