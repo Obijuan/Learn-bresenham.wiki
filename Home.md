@@ -320,5 +320,6 @@ Estoy desarrollando con el vscode. Tengo abierta la imagen en un panel del propi
 
 🚧 TODO 🚧
 
+* Modificar el ejemplo para implementar ecuaciones genéricas
 
  
