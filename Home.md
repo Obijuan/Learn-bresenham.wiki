@@ -120,6 +120,12 @@ El criterio para saber el valor del pixel $y_1$, lo obtenemos mediante esta **re
 * Si $F(x_1, \frac{1}{2})>0$, el punto de decisión está por encima de la línea. Esto significa que la línea está **por debajo** de este punto. Por tanto activamos el **pixel inferior**:  $y_1=0$
 * Si $F(x_1, \frac{1}{2})<0$, el punto de decisión está por debajo de la línea. Esto significa que la línea está **por encima** de este punto. Por tanto activamos el **pixel superior**:  $y_1=1$
 
+En esta figura se muestran los dos casos, con dos líneas distantas. En la primera línea, el punto de decisión está por encima, por lo que se activa el pixel inferior. En el segundo caso ocurre lo contrario. La línea está por encima del punto de decisión, por tanto se activa el pixel superior
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img14-esencia.svg)  
+
+
+
 🚧 TODO 🚧
 
 
