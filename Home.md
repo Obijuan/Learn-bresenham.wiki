@@ -75,8 +75,18 @@ El plano xy queda dividido en estas tres regiones. Dos de ellas son superficies.
 
 Vamos a verlo con un ejemplo numérico. Definimos la recta que parte del origen al punto final (xf,yf)=(6,3)
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img10-math-ej.svg)  
 
+La ecuación es  $y=\frac{3}{6}x = \frac{1}{2}x$
 
+La pasamos a implícita: $F(x,y)=2y-x$
 
+Evaluamos 3 puntos:
+
+* F(4,1) = 2 - 4 = -2 < 0
+* F(4,2) = 4 - 4 = 0
+* F(4,3) = 6 - 4 = 2 > 0
+
+La función F(x,y) tiene además otra propiedad: Nos indica la "distancia" vertical entre el punto a evaluar y la línea. Una distancia "negativa" significa que el punto está por debajo.  Esto nos permite comparar dos puntos y decidir cuál es el más cercano a la línea
 
 
