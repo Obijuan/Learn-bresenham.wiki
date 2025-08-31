@@ -35,3 +35,6 @@ Estas son las 2 líneas mínimas que podemos construir. Las usaremos para hacer 
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img05-linea-pixels-min.svg)  
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img06-linea-pixels-min.svg)  
+
+
