@@ -178,6 +178,12 @@ El pixel a encender está en la columna siguiente: $x_2$
 
 El nuevo punto de decisión es $(x_2, y_1 + \frac{1}{2})$
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img19-Ej1-paso1-2.svg)  
+
+Calculamos su distancia:
+
+* $F(x_2, y_1 + \frac{1}{2}) = -2 + \frac{3}{2} = \frac{-1}{2} < 0$. Por tanto elegimos el pixel superior, por lo que tenemos que $y_2=1$
+
 🚧 TODO 🚧
 
 
