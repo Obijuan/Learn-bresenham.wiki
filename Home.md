@@ -27,4 +27,6 @@ Este es otro ejemplo de línea que va desde el punto inicial (0,1) hasta el (6,4
 
 Para simplificar más empezaremos dibujando sólo líneas que parten del origen
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img03-linea-pixels-origen.svg)  
+
 
