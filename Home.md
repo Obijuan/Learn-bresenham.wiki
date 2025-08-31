@@ -159,7 +159,7 @@ Calculamos el punto de decisión
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img18-Ej1-paso0-3.svg)  
 
-* Calculamos la distancia: $F(x_1, \frac{1}{2})=\frac{3}{2}$. Como es **mayor a cero** sabemos que el siguiente pixel es inferior, por lo tanto $y_1=0$
+* Calculamos la distancia: $F(x_1, \frac{1}{2}) = F(1, \frac{1}{2}) = -1 + \frac{3}{2} = \frac{1}{2}$. Como es **mayor a cero** sabemos que el siguiente pixel es inferior, por lo tanto $y_1=0$
 
 ### Paso 1
 
