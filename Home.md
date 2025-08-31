@@ -73,6 +73,8 @@ El plano xy queda dividido en estas tres regiones. Dos de ellas son superficies.
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img09-math-recta.svg)  
 
+Vamos a verlo con un ejemplo numérico. Definimos la recta que parte del origen al punto final (xf,yf)=(6,3)
+
 
 
 
