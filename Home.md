@@ -29,4 +29,6 @@ Para simplificar más empezaremos dibujando sólo líneas que parten del origen
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img03-linea-pixels-origen.svg)  
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img04-linea-pixels-origen.svg)  
+
 
