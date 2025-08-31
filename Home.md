@@ -37,4 +37,7 @@ Estas son las 2 líneas mínimas que podemos construir. Las usaremos para hacer 
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img06-linea-pixels-min.svg)  
 
+## Principios matemáticos
+
+Supongamos que tenemos una recta que parte del origen (0,0) hacia un punto final genérico $(x_f, y_f)$
 
