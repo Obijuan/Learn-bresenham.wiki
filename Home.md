@@ -59,5 +59,9 @@ Ponemos esta ecuación de manera implícita
 
 $$x_f.y-y_f.xf=0$$
 
+Definimos una función $F(x,y): \mathbb{R}^2 \to \mathbb{R}$. Con ella podemos determinar si cualquier punto (x,y) del plano **pertenece** o no a la recta:
+
+$$F(x,y)=x_f.y-y_f.xf$$
+
 
 
