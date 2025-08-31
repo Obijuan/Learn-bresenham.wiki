@@ -153,6 +153,23 @@ Hay que determinar si el pixel que se activa es (x1, y0) (pixel inferior) o (x1,
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img17-Ej1-paso0-2.svg)  
 
+Calculamos el punto de decisión
+
+* Punto decisión: $(x_1, \frac{1}{2})$
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img18-Ej1-paso0-3.svg)  
+
+* Calculamos la distancia: $F(x_1, \frac{1}{2})=\frac{3}{2}$. Como es **mayor a cero** sabemos que el siguiente pixel es inferior, por lo tanto $y_1=0$
+
+### Paso 1
+
+Pasamos a la siguiente columna. Conocemos el pixel de esta columna:
+
+* $x_1=1$
+* $y_1=0$
+
+
+
 🚧 TODO 🚧
 
 
