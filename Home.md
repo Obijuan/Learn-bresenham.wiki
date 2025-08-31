@@ -220,6 +220,10 @@ Lo Dibujamos: plot(x3,y3)
 
 Como $x_3$ es el **punto final**, hemos terminado
 
+## Implementación del ejemplo 1
+
+
+
 🚧 TODO 🚧
 
 
