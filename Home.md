@@ -18,4 +18,7 @@ Esta es una línea que va desde el pixe 1,1 al 11,6:
 
 Cuando hablamos de la coordenada de un pixel nos refereimos a la de su **centro**, y siempre será un número entero. El pixel (0,0) es el situado en el origien. PERO, si lo representamos matemáticamente, su centro está en realidad en (0.5, 0.5)
 
+Por simplicidad empezaremos primero con las líneas situadas en el **primer cuadrante** y con pendientes menores a 1. El caso de pendiente 1 es el de 45 grados, en el que todos los píxeles están en una diagonal perfecta
+
+
 
