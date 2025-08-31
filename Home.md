@@ -89,4 +89,9 @@ Evaluamos 3 puntos:
 
 La función F(x,y) tiene además otra propiedad: Nos indica la "distancia" vertical entre el punto a evaluar y la línea. Una distancia "negativa" significa que el punto está por debajo.  Esto nos permite comparar dos puntos y decidir cuál es el más cercano a la línea
 
+## La esencia del algoritmo
 
+🚧 TODO 🚧
+
+
+ 
