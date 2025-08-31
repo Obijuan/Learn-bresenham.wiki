@@ -63,5 +63,14 @@ Definimos una función $F(x,y): \mathbb{R}^2 \to \mathbb{R}$. Con ella podemos d
 
 $$F(x,y)=x_f.y-y_f.xf$$
 
+Pero NO sólo eso... Según el valor y el signo de F(x,y), podemos saber si el punto está **por encima** de la línea, pertenece a la línea o está por debajo de ella
+
+* F(x,y) < 0: El punto (x,y) está por debajo de la recta
+* F(x,y) = 0: El punto (x,y) está exactamente sobre la recta
+* F(x,y) > 0: El punto (x,y) está por encima de la recta
+
+(Dibujo)  
+
+
 
 
