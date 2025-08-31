@@ -143,6 +143,14 @@ El primer punto lo conocemos: el origen. Por tanto sabemos que:
 
 Este punto lo dibujamos: plot(x0, y0)
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img16-Ej1-paso0.svg)  
+
+El pixel a encender está en la columna siguiente: $x_1$
+
+* $x_1=1$
+
+Hay que determinar si el pixel que se activa es (x1, y0) (pixel inferior) o (x1, y0 + 1) (pixel superior)
+
 
 
 
