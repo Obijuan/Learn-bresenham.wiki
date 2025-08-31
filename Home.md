@@ -318,6 +318,10 @@ Estoy desarrollando con el vscode. Tengo abierta la imagen en un panel del propi
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img23-vscode.png)  
 
+## Ejemplo 2
+
+En este ejemplo se dibuja la línea (4,1)
+
 🚧 TODO 🚧
 
 * Modificar el ejemplo para implementar ecuaciones genéricas
