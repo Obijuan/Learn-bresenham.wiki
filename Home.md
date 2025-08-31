@@ -49,4 +49,7 @@ La recta tiene una propiedad llamada **pendiente**. Se define como el incremento
 
 $$m=\frac{∆y}{∆x}=\frac{y_f}{x_f}$$
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img08-math-recta.svg)  
+
+
 
