@@ -168,6 +168,7 @@ Pasamos a la siguiente columna. Conocemos el pixel de esta columna:
 * $x_1=1$
 * $y_1=0$
 
+Lo Dibujamos: plot(x1,y1)
 
 
 🚧 TODO 🚧
