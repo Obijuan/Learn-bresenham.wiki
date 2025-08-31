@@ -51,5 +51,13 @@ $$m=\frac{∆y}{∆x}=\frac{y_f}{x_f}$$
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img08-math-recta.svg)  
 
+La ecuación de la recta que parte del origen y llega hasta el punto xf, yf es la siguiente:
+
+$$y=\frac{yf}{xf}x$$
+
+Ponemos esta ecuación de manera implícita
+
+$$x_f.y-y_f.xf=0$$
+
 
 
