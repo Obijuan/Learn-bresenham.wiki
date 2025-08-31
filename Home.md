@@ -20,5 +20,11 @@ Cuando hablamos de la coordenada de un pixel nos refereimos a la de su **centro*
 
 Por simplicidad empezaremos primero con las líneas situadas en el **primer cuadrante** y con pendientes menores a 1. El caso de pendiente 1 es el de 45 grados, en el que todos los píxeles están en una diagonal perfecta
 
+Este es otro ejemplo de línea que va desde el punto inicial (0,1) hasta el (6,4)
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img02-linea-pixels.svg)  
+
+
+Para simplificar más empezaremos dibujando sólo líneas que parten del origen
 
 
