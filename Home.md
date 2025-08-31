@@ -394,7 +394,5 @@ Este es el resultado:
 
 
 🚧 TODO 🚧
-
-* Modificar el ejemplo para implementar ecuaciones genéricas
 * Seguir avanzando con el algoritmo para trabajar con aritmetica entera, y eliminar las divisiones
  
