@@ -91,6 +91,13 @@ La función F(x,y) tiene además otra propiedad: Nos indica la "distancia" verti
 
 ## La esencia del algoritmo
 
+Este es el escenario de prueba. Por un lado tenemos la pantalla con sus píxeles discretos. La coordenada de cada pixel se refiere a su centro  
+Superpuesto a la pantalla ponemos nuestro sistema de referencia, que tiene el origen sobre el centro del pixel 0,0
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img11-esencia.svg)  
+
+
+
 🚧 TODO 🚧
 
 
