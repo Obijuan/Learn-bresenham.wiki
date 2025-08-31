@@ -69,7 +69,11 @@ Pero NO sólo eso... Según el valor y el signo de F(x,y), podemos saber si el p
 * F(x,y) = 0: El punto (x,y) está exactamente sobre la recta
 * F(x,y) > 0: El punto (x,y) está por encima de la recta
 
-(Dibujo)  
+El plano xy queda dividido en estas tres regiones. Dos de ellas son superficies. La tercera es la línea (la frontera entre ambas)
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img09-math-recta.svg)  
+
+
 
 
 
