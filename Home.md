@@ -184,6 +184,15 @@ Calculamos su distancia:
 
 * $F(x_2, y_1 + \frac{1}{2}) = -2 + \frac{3}{2} = \frac{-1}{2} < 0$. Por tanto elegimos el pixel superior, por lo que tenemos que $y_2=1$
 
+### Paso 2
+
+Pasamos a la siguiente columna. Conocemos el pixel de esta columna:
+
+* $x_2=2$
+* $y_2=1$
+
+Lo Dibujamos: plot(x2,y2)
+
 🚧 TODO 🚧
 
 
