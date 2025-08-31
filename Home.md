@@ -170,6 +170,7 @@ Pasamos a la siguiente columna. Conocemos el pixel de esta columna:
 
 Lo Dibujamos: plot(x1,y1)
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img19-Ej1-paso1-1.svg)  
 
 🚧 TODO 🚧
 
