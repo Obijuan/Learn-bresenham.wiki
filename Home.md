@@ -193,6 +193,12 @@ Pasamos a la siguiente columna. Conocemos el pixel de esta columna:
 
 Lo Dibujamos: plot(x2,y2)
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img20-Ej1-paso2-1.svg)  
+
+Como ya sólo queda el último punto, sabemos que es el (3,1) y no hace falta hacer cálculos.. no obstante repetimos el procedimiento para fijar las ideas
+
+El nuevo punto de decisión es ahora: $(x_3, y_2 + \frac{1}{2}) = (x_3, 1 + \frac{1}{2}) = (x_3, \frac{3}{2}$
+
 🚧 TODO 🚧
 
 
