@@ -216,6 +216,10 @@ Calculamos su distancia:
 
 Lo Dibujamos: plot(x3,y3)
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img20-Ej1-paso3-1.svg)  
+
+Como $x_3$ es el **punto final**, hemos terminado
+
 🚧 TODO 🚧
 
 
