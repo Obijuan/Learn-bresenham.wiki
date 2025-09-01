@@ -900,7 +900,28 @@ Hay que encontrar una función que me calcule eso. Luego en la implementación e
 
 Para entender este algoritmo y comprobar si funciona, lo vamos a implementar en software simulando el ráster
 
+### Principios de funcionamiento
 
+Este algoritmo es una aplicación directa de las matemáticas. En el algoritmo anterior, había que decidir entre 2 pixeles. Encendemos uno u otro. Pero ahora NO. Ahora sólo hay 1 pixel, y hay que decidir si se enciende o no
+
+El caso más sencillo es dibujar **regiones** en vez de lineas. Por el estudio que hicimos, sabemos que la función F(x,y) divide el plano xy en dos regiones, Una es la de los puntos que están **por debajo** de la línea. Y la otra es la de los puntos que están **por encima**
+
+Partimos de la fórmula general de F(x,y):
+
+$$F(x,y)=-y_f.x + x_f.y$$
+
+La evaluamos para el punto actual (x,y). Recordemos que ahora el ráster recorre TODOS los puntos. El criterio de decisión es muy sencillo en este caso:
+
+* Si F(x,y) <=0, el punto está por debajo (o justo sobre la linea). Entonces lo dibujamos
+* Si F(x,y) > 0, el punto está encima de la línea. No lo dibujamos
+
+Esta función, como NO la hemos evaluado en el punto intermedio, NO tiene valores fracionales. Todos los elementos usados: xf, yf, x, y son enteros!!!!
+
+Por similitud con el algoritmo anterior, también vamos a llamar D(x,y) a esta función distancia. Ahora D(x,y) = F(x,y) (es la misma)
+
+En este dibujo se muestra una pantalla de 3x3 en la que se ha aplicado D(x,y) a TODO los puntos. Se han iluminado los que tiene Distancia 0 ó negativa
+
+(Dibujo)  
 
 
 🚧 TODO 🚧
