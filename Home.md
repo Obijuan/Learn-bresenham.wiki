@@ -1088,6 +1088,8 @@ Es decir, vamos a evaluar en el punto $(x, y-\frac{1}{2})$
 
 $$F(x, y-\frac{1}{2}) = -y_f.x + x_f(y-\frac{1}{2})$$
 
+Como estamos evaluando, de momento NO lo pasamos a aritmética entera. Vamos a hacer los cálculos así, a ver qué ocurre. Queremos que el ejemplo anterior funcione, y que el anterior no se rompa...
+
 
 
 🚧 TODO 🚧
