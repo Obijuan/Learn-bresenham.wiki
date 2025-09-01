@@ -314,6 +314,27 @@ Claro, es una imagen extremadamente pequeña. Aquí está aumentada:
 
 ¡Funciona perfectamente!
 
+Esta es la salida en la consola tras su ejecucion:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-bresenham$ /usr/bin/python /home/obijuan/Develop/Learn-bresenham/Wiki/Log/Ejemplos/2025-08-31-Ej04.py
+
+* Paso 0
+- Pixel actual x=0, y=0
+- Punto de decision: xd=1, y=0.5
+- Distancia: D=0.5
+
+* Paso 1
+- Pixel actual x=1, y=0
+- Punto de decision: xd=2, y=0.5
+- Distancia: D=-0.5
+
+* Paso 2
+- Pixel actual x=2, y=1
+- Punto de decision: xd=3, y=1.5
+- Distancia: D=1.5
+```
+
 Estoy desarrollando con el vscode. Tengo abierta la imagen en un panel del propio vscode, y he hecho zoom. Al apretar el botón de play para ejecutar el programa python se genera el nuevo archivo que sobreescribe al anterior y se actualiza automáticamente en el visual. ¡Es muy cómodo!
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img23-vscode.png)  
@@ -321,6 +342,8 @@ Estoy desarrollando con el vscode. Tengo abierta la imagen en un panel del propi
 ## Ejemplo 2
 
 En este ejemplo se dibuja la línea (4,1) utilizando la ecuación genérica
+
+* **Fichero**: 2025-08-31-Ej05.py
 
 ```python
 from PIL import Image, ImageDraw
@@ -392,6 +415,32 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img24-test.png)  
 
+Y esta su salida en consola:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-bresenham$ /usr/bin/python /home/obijuan/Develop/Learn-bresenham/Wiki/Log/Ejemplos/2025-08-31-Ej05.py
+
+* Paso 0
+- Pixel actual x=0, y=0
+- Punto de decision: xd=1, y=0.5
+- Distancia: D=1.0
+
+* Paso 1
+- Pixel actual x=1, y=0
+- Punto de decision: xd=2, y=0.5
+- Distancia: D=0.0
+
+* Paso 2
+- Pixel actual x=2, y=0
+- Punto de decision: xd=3, y=0.5
+- Distancia: D=-1.0
+
+* Paso 3
+- Pixel actual x=3, y=1
+- Punto de decision: xd=4, y=1.5
+- Distancia: D=2.0
+```
+
 Aquí hay más pruebas. Parece que el algoritmo funciona bastante bien
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img25-test.svg)  
@@ -400,6 +449,7 @@ Aquí hay más pruebas. Parece que el algoritmo funciona bastante bien
 
 ## Aritmetica entera
 
+Si nos fijamos en la salida en consola del ejemplo anterior, vemos que aparecen números con decimales en los valores de la distancia  
 El algoritmo se puede implementar de manera que solo se use aritmetica entera, y no sean necesarios números en punto flotante
 
 Partimos de la función de distancia, que proviene de la ecuación de la recta:
