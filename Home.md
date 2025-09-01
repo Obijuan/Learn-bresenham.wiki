@@ -1076,7 +1076,9 @@ Este es el resultado: 2025-09-01-Ej06-region-raster-4x4.py
 
 Aprovecho para dibujar el mapa de la función D
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img03-raster-4x4.svg)  
 
+Observamos que el punto (2,1) NO está dibujado, pero sin embargo debería ser parte del triángulo inferior, para que la línea de fronetera sea similar a la dibujada directamente con el algoritmo
 
 
 🚧 TODO 🚧
