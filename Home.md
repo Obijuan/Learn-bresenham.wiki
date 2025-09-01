@@ -1080,6 +1080,15 @@ Aprovecho para dibujar el mapa de la función D
 
 Observamos que el punto (2,1) NO está dibujado, pero sin embargo debería ser parte del triángulo inferior, para que la línea de fronetera sea similar a la dibujada directamente con el algoritmo
 
+## Problema: Cambio del punto de evaluacion
+
+La hipotenusa del triángulo queremos que sea la misma que se dibujaría con el algoritmo normal. Cuando elegimos el punto central del pixel para su evaluación, algunos puntos no se incluyen. Vamos a intentar solucionarlo cambiando el punto de evaluación para que sea el centro de la parte inferior. Lo que queremos garantizar es que si el centro inferior está bajo la línea, entonces que se pinte también el pixel
+
+Es decir, vamos a evaluar en el punto $(x, y-\frac{1}{2})$
+
+$$F(x, y-\frac{1}{2}) = -y_f.x + x_f(y-\frac{1}{2})$$
+
+
 
 🚧 TODO 🚧
 * Pensar como dibujar la linea mediante renderizado
