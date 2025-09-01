@@ -1529,7 +1529,132 @@ De momento los algoritmos de rasterización los descarto. Los retomaré cuando h
 
 Lo siguiente es tener una pantalla más grande: 16 x 12:    12 filas y 16 columnas. Esta es la pantalla que se tiene en el simulador Venus de RISCV en VSCode, y que ya tengo controlado en ensamblador. La idea es hacer ejemplos en python y en el futuro migrarlos a este simulador, y programarlos en ensamblador
 
+Me he venido arriba y me ha quedado una pantalla paramétrica que es la caña!!!
 
+* **Fichero**: 2025-09-01-Ej09-pantalla-16x12.py
+
+```python
+# -----------------------
+# -- CONSTANTES
+# -----------------------
+# -- Tamaño de la memoria
+SIZE_X = 16
+SIZE_Y = 12
+
+# ------------------------
+# -- MEMORIA
+# ------------------------
+# -- Esta es la memoria de pantalla, con tamaño fijo
+mem = [[' ' for _ in range(SIZE_X)] for _ in range(SIZE_Y)]
+
+
+# ------------------------------------------------------------
+# -- Refresco: Dibujar la memoria de pantalla en la consola
+# ------------------------------------------------------------
+def mem_refresh():
+
+    # -- Imprimir la memoria en la consola
+    print()
+    print('  ┌' + '──' * (SIZE_X-1) + '──┐')
+    for y, fila in enumerate(reversed(mem)):
+
+        # -- Inicio de la fila
+        print(f'{SIZE_Y-(y+1):02}│', end='')
+
+        # -- Imprimir la fila
+        for car in fila:
+            print(f"{car}", end='')
+
+        # -- final de fila
+        print('│')
+    print('  └' + '──' * (SIZE_X-1) + '──┘')
+
+    # -- Obtener la lista de coordenadas x
+    # -- Primero el digito de mayor peso
+    # dig10 = [f'{i // 10} ' for i in range(SIZE_X)]
+    dig10 = [f'{i % 10} ' if i // 10 == 0 else f'{i // 10} '
+             for i in range(SIZE_X)]
+
+    dig10 = ''.join(dig10)
+    print('    ' + dig10 + ' ')
+
+    # -- Ahora las unidades
+    dig1 = ['  ' if i // 10 == 0 else f'{i % 10} ' for i in range(SIZE_X)]
+
+    # -- convertirla a cadena
+    dig1 = ''.join(dig1)
+    print('    ' + dig1 + ' ')
+    print()
+
+
+# -----------------------------------------
+# -- Dibujar un punto en la pantalla
+# -----------------------------------------
+def plot(x: int, y: int):
+    mem[y][x] = '🟢'
+    # '██'
+    # '●'
+    # '•'
+    # '⭕'
+    # '█'
+
+
+# -----------------------------------------
+# -- Borrar la pantalla
+# -----------------------------------------
+def clear():
+    for y, line in enumerate(mem):
+        for x, _ in enumerate(line):
+            mem[y][x] = '⚫'
+            # '  '
+
+
+# ----------------------------------------------------
+# - Dibujar una linea desde el origen hasta el
+# - punto (xf, yf)
+# ----------------------------------------------------
+def draw_line(xf, yf):
+
+    # -- Valor inicial de y
+    # -- Comenzamos en el origen
+    y = 0
+
+    for x in range(xf):
+
+        # -- Dibujar pixel actual
+        plot(x, y)
+
+        # -- Calcular distancia del siguiente pixel a la linea
+        D = xf * (2*y + 1) - 2*yf*(x + 1)
+
+        # -- Si pixel debajo de la linea, incrementar y
+        if D < 0:
+            y = y + 1
+
+    # -- Dibujar el punto final
+    plot(xf, yf)
+
+
+# -----------
+# -- MAIN
+# -----------
+
+clear()
+draw_line(15, 6)
+mem_refresh()
+```
+
+Así es como queda la pantalla en la consola:
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img07-pantalla-16x11-linea.png)  
+
+Como es paramétrica, la podemos poner de cualquier tamaño. Aquí tiene un tamaño de 2x2:
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img08-pantalla-2x2-linea.png)  
+
+Y esta es de 5x5:
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img09-pantalla-5x5-linea.png)  
 
 
 🚧 TODO 🚧
