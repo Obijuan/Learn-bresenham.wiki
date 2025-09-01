@@ -1058,9 +1058,10 @@ obijuan@JANEL:~/Develop/Learn-bresenham$ /usr/bin/python /home/obijuan/Develop/L
 
 Se han utilizado las 3 líneas posibles para definir el triángulo, y comprobar que se renderiza correctamente
 
+## Ejemplo 8: Triángulo relleno en pantalla 4x4
+
 
 🚧 TODO 🚧
-* Ejemplo del triángulo para 4x4
 * Pensar como dibujar la linea mediante renderizado
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
  
