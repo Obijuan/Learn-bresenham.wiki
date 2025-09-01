@@ -57,11 +57,11 @@ $$y=\frac{yf}{xf}x$$
 
 Ponemos esta ecuación de manera implícita
 
-$$x_f.y-y_f.xf=0$$
+$$x_f.y-y_f.x=0$$
 
 Definimos una función $F(x,y): \mathbb{R}^2 \to \mathbb{R}$. Con ella podemos determinar si cualquier punto (x,y) del plano **pertenece** o no a la recta:
 
-$$F(x,y)=x_f.y-y_f.xf$$
+$$F(x,y)=x_f.y-y_f.x$$
 
 Pero NO sólo eso... Según el valor y el signo de F(x,y), podemos saber si el punto está **por encima** de la línea, pertenece a la línea o está por debajo de ella
 
@@ -395,6 +395,24 @@ Este es el resultado:
 Aquí hay más pruebas. Parece que el algoritmo funciona bastante bien
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-08-31-Img25-test.svg)  
+
+# 2025-09-1
+
+## Aritmetica entera
+
+El algoritmo se puede implementar de manera que solo se use aritmetica entera, y no sean necesarios números en punto flotante
+
+Partimos de la función de distancia, que proviene de la ecuación de la recta:
+
+$$F(x,y)=x_f.y-y_f.x$$
+
+Sea i el paso actual del algoritmo, empezando por i=0. El punto de decisión tiene esta expresión:
+
+$$pd_i = (x_i + 1, y_i + \frac{1}{2}$$
+
+Calculamos su distancia:
+
+$$F(pd_i) = F(x_i + 1, y_i + \frac{1}{2}) = x_f.(y_i + \frac{1}{2}) - y_f.(x_i + 1)$$
 
 🚧 TODO 🚧
 * Seguir avanzando con el algoritmo para trabajar con aritmetica entera, y eliminar las divisiones
