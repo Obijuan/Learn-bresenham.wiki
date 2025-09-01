@@ -1090,7 +1090,11 @@ $$F(x, y-\frac{1}{2}) = -y_f.x + x_f(y-\frac{1}{2})$$
 
 Como estamos evaluando, de momento NO lo pasamos a aritmética entera. Vamos a hacer los cálculos así, a ver qué ocurre. Queremos que el ejemplo anterior funcione, y que el anterior no se rompa...
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img04-raster-4x4-fix.svg)  
 
+Efectivamente esto resuelve el problema, al menos para este caso. Para obtener sólo número enteros vamos a multiplicar la función por 2. Esta es nuestra nuea función de distancia:
+
+$$D(x,y) = 2F(x, y-\frac{1}{2}) = -2y_f.x + 2x_f(y-\frac{1}{2}) = -2y_f.x + x_f(2y-1)$$ 
 
 🚧 TODO 🚧
 * Pensar como dibujar la linea mediante renderizado
