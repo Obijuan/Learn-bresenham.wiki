@@ -919,10 +919,15 @@ Esta función, como NO la hemos evaluado en el punto intermedio, NO tiene valore
 
 Por similitud con el algoritmo anterior, también vamos a llamar D(x,y) a esta función distancia. Ahora D(x,y) = F(x,y) (es la misma)
 
-En este dibujo se muestra una pantalla de 3x3 en la que se ha aplicado D(x,y) a TODO los puntos. Se han iluminado los que tiene Distancia 0 ó negativa
+En este dibujo se muestra una pantalla de 3x3 en la que se ha aplicado D(x,y) a TODO los puntos. Se han iluminado los que tienen Distancia 0 ó negativa
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img02-raster-3x3.svg)  
 
+Comprobamos que con sólo ver el valor de D de manera independiente para cada pixel, sabemos si debe estar encendido o no
+
+## Ejemplo 7: Triángulo relleno en pantalla 3x3
+
+En este ejemplo se utiliza la línea (2,1) para rellenar la región inferior, que es un triángulo rectángulo. El renderizado se realiza utilizando un ráster que recorre la memoria
 
 🚧 TODO 🚧
 * Pruebas del algoritmo para hardware, pero en software: simular un raster y renderizar la memoria como si fuese hardware
