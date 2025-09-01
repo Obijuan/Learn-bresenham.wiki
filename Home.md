@@ -1096,6 +1096,10 @@ Efectivamente esto resuelve el problema, al menos para este caso. Para obtener s
 
 $$D(x,y) = 2F(x, y-\frac{1}{2}) = -2y_f.x + 2x_f(y-\frac{1}{2}) = -2y_f.x + x_f(2y-1)$$ 
 
+## Ejemplo 9: Triángulos rellenos en pantalla 4x4
+
+
+
 🚧 TODO 🚧
 * Pensar como dibujar la linea mediante renderizado
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
