@@ -587,6 +587,125 @@ De esta manera, en hardware, cada recta es un bloque independiente. Permite dibu
 
 Voy a programar algunos ejemplos en python en la consola, para hacer pruebas y comprobar que esto funciona
 
+## Ejemplo 4: pantalla 2x2 en consola
+
+Lo primero es probar el algoritmo actual pero en la consola. Así se simplifica todo más. Vamos con la pantalla más pequeña posible: una de 2x2. Solo hay 2 líneas que podemos dibujar: la horizontal y la diagonal. Ambas tienen longitud 2
+
+En realidad, para estes caso no hace falta utilizar el algoritmo puesto que solo hay que pintar el punto inicial (origen) y el final. Pero usaremos el algoritmo para comprobar que todo está ok
+
+* **Fichero**: 2025-09-01-Ej02-console.py
+
+```bash
+# ------------------------
+# -- MEMORIA
+# ------------------------
+# -- Esta es la memoria de pantalla, con tamaño
+# -- fijo de 2x2
+mem = [
+    [' ', ' '],
+    [' ', ' ']
+]
+
+
+# ------------------------------------------------------------
+# -- Refresco: Dibujar la memoria de pantalla en la consola
+# ------------------------------------------------------------
+def mem_refresh():
+
+    # -- Imprimir la memoria en la consola
+    print()
+    print(' ┌──┐')
+    for y, fila in enumerate(reversed(mem)):
+
+        # -- Inicio de la fila
+        print(f'{1-y}│', end='')
+
+        # -- Imprimir la fila
+        for car in fila:
+            print(f"{car}", end='')
+
+        # -- final de fila
+        print('│')
+    print(' └──┘')
+    print('  01')
+    print()
+
+
+# -----------------------------------------
+# -- Dibujar un punto en la pantalla
+# -----------------------------------------
+def plot(x: int, y: int):
+    mem[y][x] = '*'
+
+
+# -----------------------------------------
+# -- Borrar la pantalla
+# -----------------------------------------
+def clear():
+    for y, line in enumerate(mem):
+        for x, _ in enumerate(line):
+            mem[y][x] = ' '
+
+
+# ----------------------------------------------------
+# - Dibujar una linea desde el origen hasta el
+# - punto (xf, yf)
+# ----------------------------------------------------
+def draw_line(xf, yf):
+
+    # -- Valor inicial de y
+    # -- Comenzamos en el origen
+    y = 0
+
+    for x in range(xf):
+
+        # -- Dibujar pixel actual
+        plot(x, y)
+
+        # -- Calcular distancia del siguiente pixel a la linea
+        D = xf * (2*y + 1) - 2*yf*(x + 1)
+
+        # -- Si pixel debajo de la linea, incrementar y
+        if D < 0:
+            y = y + 1
+
+    # -- Dibujar el punto final
+    plot(xf, yf)
+
+
+# -----------
+# -- MAIN
+# -----------
+
+clear()
+draw_line(1, 0)
+mem_refresh()
+
+clear()
+draw_line(1, 1)
+mem_refresh()
+```
+
+Este es el resultado:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-bresenham$ /usr/bin/python /home/obijuan/Develop/Learn-bresenham/Wiki/Log/Ejemplos/2025-09-01-Ej02-console.py
+
+ ┌──┐
+1│  │
+0│**│
+ └──┘
+  01
+
+
+ ┌──┐
+1│ *│
+0│* │
+ └──┘
+  01
+```
+
 🚧 TODO 🚧
+* Pruebas del algoritmo para hardware, pero en software: simular un raster y renderizar la memoria como si fuese hardware
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
  
