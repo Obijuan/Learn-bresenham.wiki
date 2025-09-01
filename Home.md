@@ -1060,6 +1060,24 @@ Se han utilizado las 3 líneas posibles para definir el triángulo, y comprobar 
 
 ## Ejemplo 8: Triángulo relleno en pantalla 4x4
 
+* **Fichero**:  
+
+Este es el resultado: 2025-09-01-Ej06-region-raster-4x4.py
+
+```bash
+#   ┌────┐   ┌────┐   ┌────┐   ┌────┐
+#  3│    │  3│    │  3│    │  3│   *│
+#  2│    │  2│    │  2│   *│  2│  **│
+#  1│    │  1│   *│  1│  **│  1│ ***│
+#  0│****│  0│****│  0│****│  0│****│
+#   └────┘   └────┘   └────┘   └────┘
+#    0123     0123     0123     0123
+```
+
+Aprovecho para dibujar el mapa de la función D
+
+
+
 
 🚧 TODO 🚧
 * Pensar como dibujar la linea mediante renderizado
