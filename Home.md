@@ -1284,7 +1284,13 @@ mem_refresh()
 #    0123     0123     0123     0123
 ```
 
+## Rasterización de una línea
+
+El algoritmo para el dibujo de líneas con Bresehan ya está controlado (falta la parte de optimización). Este algoritmo funciona muy bien en el software. Ahora quiero hacer la versión para el ráster: se deben evaluar TODOS los puntos. Hay que crear una función de evaluación aplicable a cada pixel, que indique si se debe renderizar o no...
+
+Tengo que pensar cómo hacerlo. No vale simplemente con el signo, porque eso nos da el triángulo inferior relleno. Hay que quedarse sólo con la frontera
+
+
 🚧 TODO 🚧
-* Pensar como dibujar la linea mediante renderizado
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
  
