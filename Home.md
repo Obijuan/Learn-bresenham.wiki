@@ -890,6 +890,18 @@ Las pruebas se han recopilado en este archivo de texto (la salida del programa l
   0123     0123     0123     0123
 ```
 
+## Algoritmo para rasterizadores
+
+El algoritmo de Bresenham está optimizado para programarse en una cpu. Es decir, por **software**. Por eso, si la línea tiene una distancia en x de DX pixeles, el algoritmo sólo tiene que repetirse DX veces, una por cada coordenada x
+
+Sin embargo en los rásteres hardware se **evaluan todos los puntos** de la pantalla. El ráster pasa por todos y cada uno de los puntos de la pantalla, secuencialmente. Para cada pixel hay que decidir si se pinta, porque está sobre la línea, o bien se deja en blanco
+
+Hay que encontrar una función que me calcule eso. Luego en la implementación en python de este algoritmo, lo que haremos será simular un raster que recorre todos los puntos. Y para cada uno de ellos decidimos si se activa o no. En software este algoritmo es más lento, porque hay que calcularlo para **todos los puntos de la pantalla**. Sin embargo en hardware no tenemos este problema
+
+Para entender este algoritmo y comprobar si funciona, lo vamos a implementar en software simulando el ráster
+
+
+
 
 🚧 TODO 🚧
 * Pruebas del algoritmo para hardware, pero en software: simular un raster y renderizar la memoria como si fuese hardware
