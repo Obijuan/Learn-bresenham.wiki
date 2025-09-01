@@ -1061,6 +1061,6 @@ Se han utilizado las 3 líneas posibles para definir el triángulo, y comprobar 
 
 🚧 TODO 🚧
 * Ejemplo del triángulo para 4x4
-* Pruebas del algoritmo para hardware, pero en software: simular un raster y renderizar la memoria como si fuese hardware
+* Pensar como dibujar la linea mediante renderizado
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
  
