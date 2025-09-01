@@ -709,6 +709,12 @@ En realidad en la terminal se ve mejor, pero en la wiki se introducen espacias e
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img01-console-mem-2x2.png)  
 
+## Ejemplo 5: pantalla 3x3 en consola
+
+Para seguir evaluando el algoritmo y mostrar el resultado en consola, vamos a probar con el siguiente tamaño de pantalla: 3x3. Ahora ya sí que el algoritmo tiene que entrar en acción y podemos comprobar así su funcionamiento
+
+
+
 🚧 TODO 🚧
 * Pruebas del algoritmo para hardware, pero en software: simular un raster y renderizar la memoria como si fuese hardware
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
