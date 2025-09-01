@@ -1290,6 +1290,12 @@ El algoritmo para el dibujo de líneas con Bresehan ya está controlado (falta l
 
 Tengo que pensar cómo hacerlo. No vale simplemente con el signo, porque eso nos da el triángulo inferior relleno. Hay que quedarse sólo con la frontera
 
+Ya he encontrado un criterio. Requiere de más cálculos, y seguramente habrá mejores formas de hacerlo, pero parece que funciona bien. La idea es calcular la distancia en los puntos medios superior (Top) e inferior (Bottom) y comprobar si la línea a dibujar pasa entre esos dos puntos. Eso se comprueba fácilmente comprobando que el signo de DB es negativo y el de DT es positivo
+
+En esta imagen se muestra la idea:
+
+
+
 
 🚧 TODO 🚧
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
