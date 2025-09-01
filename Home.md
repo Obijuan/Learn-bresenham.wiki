@@ -478,6 +478,8 @@ $$D_i = 2.F(pd_i) = 2.x_f.(y_i + \frac{1}{2}) - 2.y_f.(x_i+1)) = x_f.(2y_i + 1) 
 
 Este ejemplo es igual al 2, pero empleando la nueva ecuacion:
 
+* **Fichero**: 2025-09-01-Ej01-int.py
+
 ```python
 from PIL import Image, ImageDraw
 
@@ -572,6 +574,18 @@ obijuan@JANEL:~/Develop/Learn-bresenham$ /usr/bin/python /home/obijuan/Develop/L
 🟢 Paso 3 (FINAL):
 - Punto (3, 1)
 ```
+
+## Bresenhan y rasterizadores
+
+El algoritmo que tenemos implementado hasta ahora es MUY INTERESANTE. Dado cualquier punto del plano xy, sabemos decidir si el pixel correspondiente se debe encender o no
+
+Basta con evaluar la función D(x,y) en el punto actual y obtener su signo. Si es negativo NO se enciende, pero si es positivo lo encendemos
+
+Esto permite generar las rectas directamente escaneando una memoria, punto a punto, y almacenando su valor correspondiente (pixel on/off). Y esto por tanto permite implementarlo en rásteres hardware. El ráster en cada momento selecciona un pixel. Sólo hay que calcular la función D(x,y) en ese punto, detectar el signo y activar el pixel o no
+
+De esta manera, en hardware, cada recta es un bloque independiente. Permite dibujar a unas velocidades altísimas, a costa de consumir hardware
+
+Voy a programar algunos ejemplos en python para hacer pruebas y comprobar que esto funciona
 
 🚧 TODO 🚧
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
