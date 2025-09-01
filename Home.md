@@ -408,7 +408,7 @@ $$F(x,y)=x_f.y-y_f.x$$
 
 Sea i el paso actual del algoritmo, empezando por i=0. El punto de decisión tiene esta expresión:
 
-$$pd_i = (x_i + 1, y_i + \frac{1}{2}$$
+$$pd_i = (x_i + 1, y_i + \frac{1}{2})$$
 
 Calculamos su distancia:
 
