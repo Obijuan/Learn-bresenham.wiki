@@ -1294,6 +1294,20 @@ Ya he encontrado un criterio. Requiere de más cálculos, y seguramente habrá m
 
 En esta imagen se muestra la idea:
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img05-raster-4x4-linea.svg)  
+
+Para **cada pixel** del renderizado hay que **evaluar 2 puntos**: El centro superior y el centro inferior. Estas son las dos funciones a evaluar:
+
+* **Centro superior**: $F(x, y + \frac{1}{2}) = -y_f.x + x_f(y+\frac{1}{2})$ 
+* **Centro inferior**: $F(x, y - \frac{1}{2}) = -y_f.x + x_f(y-\frac{1}{2})$ 
+
+Lo convertimos a aritmética entera multiplicando por 2, ya que de las funciones sólo nos interesa su signo. Definimos las funciones de distancia del centro superior (DT) y del inferior (DB)
+
+* $DT=2F(x, y + \frac{1}{2}) = -2y_f.x + x_f(2y+1)$
+* $DB=2F(x, y - \frac{1}{2}) = -2y_f.x + x_f(2y-1)$
+
+Con estos dos puntos, DB y DT, construimos el intervalo [DB, DT]. Estos son sus valores para el ejemplo anterior:
+
 
 
 
