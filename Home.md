@@ -414,6 +414,14 @@ Calculamos su distancia:
 
 $$F(pd_i) = F(x_i + 1, y_i + \frac{1}{2}) = x_f.(y_i + \frac{1}{2}) - y_f.(x_i + 1)$$
 
+Esta expresión hay que evaluarla en todos los pasos del algoritmo. Vemos que tiene el término $\frac{1}{2}$, que es un número no entero
+
+Por la naturaleza del algoritmo, lo único que nos interesa de el **signo** de esta expresión, que es el que usamos para obtener la siguiente posición y. Si tiene un valor negativo, la recta está por debajo y por tanto incrementamos y
+
+Dado que **sólo interesa el signo**, podemos **multiplicar esta expresión por 2**, y así eliminamos el término $\frac{1}{2}$.  Esta nueva función distancia la denotamos por $D_i$:
+
+$$D_i = 2.F(pd_i) = 2.x_f.(y_i + \frac{1}{2}) - 2.y_f.(x_i+1)) = x_f.(2y_i + 1) - 2y_f.(x_i+1))$$
+
 🚧 TODO 🚧
 * Seguir avanzando con el algoritmo para trabajar con aritmetica entera, y eliminar las divisiones
  
