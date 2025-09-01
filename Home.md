@@ -1523,7 +1523,17 @@ mem_refresh()
 #    0123     0123     0123     0123
 ```
 
+## Pantalla de 16x12
+
+De momento los algoritmos de rasterización los descarto. Los retomaré cuando haga algo en hardware. De momento nos centramos en el algoritmo de Bresenham para software
+
+Lo siguiente es tener una pantalla más grande: 16 x 12:    12 filas y 16 columnas. Esta es la pantalla que se tiene en el simulador Venus de RISCV en VSCode, y que ya tengo controlado en ensamblador. La idea es hacer ejemplos en python y en el futuro migrarlos a este simulador, y programarlos en ensamblador
+
+
+
 
 🚧 TODO 🚧
+* Incorporar punto inicial x0,y0 diferente del origen
+* Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
  
