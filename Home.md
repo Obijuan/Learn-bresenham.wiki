@@ -422,6 +422,12 @@ Dado que **sólo interesa el signo**, podemos **multiplicar esta expresión por 
 
 $$D_i = 2.F(pd_i) = 2.x_f.(y_i + \frac{1}{2}) - 2.y_f.(x_i+1)) = x_f.(2y_i + 1) - 2y_f.(x_i+1))$$
 
+¡Ahora todos los cálculos son enteros!
+
+## Ejemplo 3
+
+
+
 🚧 TODO 🚧
 * Seguir avanzando con el algoritmo para trabajar con aritmetica entera, y eliminar las divisiones
  
