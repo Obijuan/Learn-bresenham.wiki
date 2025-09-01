@@ -585,7 +585,7 @@ Esto permite generar las rectas directamente escaneando una memoria, punto a pun
 
 De esta manera, en hardware, cada recta es un bloque independiente. Permite dibujar a unas velocidades altísimas, a costa de consumir hardware
 
-Voy a programar algunos ejemplos en python para hacer pruebas y comprobar que esto funciona
+Voy a programar algunos ejemplos en python en la consola, para hacer pruebas y comprobar que esto funciona
 
 🚧 TODO 🚧
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
