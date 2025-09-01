@@ -1312,7 +1312,7 @@ Con estos dos puntos, DB y DT, construimos el intervalo [DB, DT]. Estos son sus 
 
 Mirando el intervalo observamos que si los extremos son positivos, se tiene el triángulo superior. Si los dos extremos son negativos, se tiene el triángulo inferior. Y si tienen signos diferentes, estamos en la frontera: la propia línea!
 
-## Ejemplo 01: Lineas renderizadas en pantalla 4x4
+## Ejemplo 10: Lineas renderizadas en pantalla 4x4
 
 * **Fichero**: 2025-09-01-Ej08-linea-raster-4x4.py
 
