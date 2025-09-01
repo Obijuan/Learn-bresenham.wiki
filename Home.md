@@ -854,6 +854,41 @@ Se ha aprovechado para hacer la memoria parametrica, así es más fácil crear p
 
 ## Ejemplo 6: pantalla 4x4 en consola
 
+Otra prueba con pantalla de 4x4 en la consola
+
+* **Ficharo**: 2025-09-01-Ej04-console-4x4
+
+No pongo el código
+
+Las pruebas se han recopilado en este archivo de texto (la salida del programa lo pone todo en vertical)
+
+```
+ ┌────┐   ┌────┐
+3│    │  3│    │
+2│    │  2│    │
+1│    │  1│ *  │
+0│**  │  0│*   │
+ └────┘   └────┘
+  0123     0123
+
+
+ ┌────┐   ┌────┐   ┌────┐
+3│    │  3│    │  3│    │
+2│    │  2│    │  2│  * │
+1│    │  1│  * │  1│ *  │
+0│*** │  0│**  │  0│*   │
+ └────┘   └────┘   └────┘
+  0123     0123     0123
+
+
+ ┌────┐   ┌────┐   ┌────┐   ┌────┐
+3│    │  3│    │  3│    │  3│   *│
+2│    │  2│    │  2│   *│  2│  * │
+1│    │  1│  **│  1│ ** │  1│ *  │
+0│****│  0│**  │  0│*   │  0│*   │
+ └────┘   └────┘   └────┘   └────┘
+  0123     0123     0123     0123
+```
 
 
 🚧 TODO 🚧
