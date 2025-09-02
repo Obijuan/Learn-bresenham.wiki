@@ -1727,6 +1727,14 @@ $$D_{i+1} = 2F(x_i +2, y_i + \frac{1}{2}) = -2y_f(x_i + 2) + x_f(2y_i + 1)$$
 
 $$ΔD=-2y_f(x_i + 2) + x_f(2y_i + 1) + 2y_f.(x_i+1) - xf.(2y_i + 1) = -2y_f$$ 
 
+* **Caso inclinado**: Punto de decisión: $(x_i +2, y_i + \frac{3}{2})$
+
+$$D_{i+1} = 2F(x_i +2, y_i + \frac{3}{2}) = -2y_f(x_i + 2) + x_f(2y_i + 3)$$
+
+$$ΔD=-2y_f(x_i + 2) + x_f(2y_i + 3) + 2y_f.(x_i+1) - x_f.(2y_i + 1) = -2y_f  + 2x_f$$
+
+
+
 🚧 TODO 🚧
 * Incorporar punto inicial x0,y0 diferente del origen
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
