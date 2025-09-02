@@ -1696,14 +1696,18 @@ Resulta que el valor ΔD es un número **fijo**, que sólo depende del caso:
 * **Caso recto**: $$ΔD = -2y_f$$
 * **Caso inclinado**: $$ΔD = -2y_f + 2x_f$$
 
-En esta figura se muestra gráficamente. El valor $D_i+1$ se ha dibujado con dos vectores, uno apuntando arriba y el otro abajo. Con esto indicamos que todavía NO conocemos el valor de $D_i+1$, y por tanto no sabemos todavía qué pixel encender, si el superior o el inferior. Será uno u otro en función del resultado
+En esta figura se muestra gráficamente. El valor $D_{i+1}$ se ha dibujado con dos vectores, uno apuntando arriba y el otro abajo. Con esto indicamos que todavía NO conocemos el valor de $D_{i+1}$, y por tanto no sabemos todavía qué pixel encender, si el superior o el inferior. Será uno u otro en función del resultado
 
-(Dibujo)
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-02-img03-explicacion.svg)  
 
 Vemos que el punto de decisión para calcular $D_i+1$ depende también del caso:
 
 * **Caso recto**: punto de decisión en $(x_i+2, y_i + \frac{1}{2})$
 * **Caso inclinado**: Punto de decisión en $(x_i+2, y_i + \frac{3}{2})$
+
+Comprobamos que en ambos casos, el cálculo de $D_{i+1}$ es fácil. Las operaciones son muy sencillas. De hecho, la única multiplicación que hay es por 2, que en hardware se implementa haciendo un desplazamiento de un bit hacia la izquierda. ¡Es muy rápido!
+
+## Demostración de los valores para ΔD
 
 
 
