@@ -1893,6 +1893,7 @@ Este es el resultado:
 
 
 🚧 TODO 🚧
+* Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Incorporar punto inicial x0,y0 diferente del origen
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
