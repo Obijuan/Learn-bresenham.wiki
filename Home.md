@@ -1658,7 +1658,22 @@ Y esta es de 5x5:
 
 # 2025-09-02
 
+## Optimización del algoritmo
 
+Volvemos al inicio. Queremos dibujar una recta entre el origen (0,0) y un punto final (xf, yf). De momento limitados sólo al primer octante: rectas con pendiente menor a 1: la distancia en x es siempre mayor a la distancia en y
+
+La ecuación implícita de la recta queda así, como ya conocemos:
+
+$$F(x,y)=-y_f.x + xf.y$$
+
+El algoritmo itera desde x=0 hasta x=xf. Tomamos como referencia el caso generico $x_i$
+
+Dados dos píxeles situados en las columnas $x_i$ y $x_i + 1$, sólo tenemos **2 casos posibles**
+
+* **Caso recto**: Los píxeles están en la misma horizontal. Su cordenada *y* es la misma: $y_i$
+* **Caso inclinado**: El pixel en $x_i + 1$ está un pixel más arriba que el pixel i. Su cordenada y es ahora $y_i + 1$
+
+(Dibujo)
 
 🚧 TODO 🚧
 * Incorporar punto inicial x0,y0 diferente del origen
