@@ -1733,6 +1733,10 @@ $$D_{i+1} = 2F(x_i +2, y_i + \frac{3}{2}) = -2y_f(x_i + 2) + x_f(2y_i + 3)$$
 
 $$ΔD=-2y_f(x_i + 2) + x_f(2y_i + 3) + 2y_f.(x_i+1) - x_f.(2y_i + 1) = -2y_f  + 2x_f$$
 
+## Descripción del algoritmo
+
+Ya tenemos toda la información para describir el algoritmo para luego implementarlo
+
 
 
 🚧 TODO 🚧
