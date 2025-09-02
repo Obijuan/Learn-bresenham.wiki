@@ -1675,7 +1675,7 @@ Dados dos píxeles situados en las columnas $x_i$ y $x_i + 1$, sólo tenemos **2
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-02-img01-explicacion.svg)  
 
-Sabemos cuál de los casos ocurre porque conocemos la "distancia" $D_i$. En un caso $D_i$ es negativa, y en el otro positiva. Este valor $D_i$ lo representamos como una flecha que apunta hacia la recta ideal a dibujar, y lo situamos en el punto donde se evalúa: El **punto de decisión**, que para ambos casos está situado en el centro superior del pixel i+1, cuya coordenada es $(x_i+1, y_i+\frac{1}{2})
+Sabemos cuál de los casos ocurre porque conocemos la "distancia" $D_i$. En un caso $D_i$ es negativa, y en el otro positiva. Este valor $D_i$ lo representamos como una flecha que apunta hacia la recta ideal a dibujar, y lo situamos en el punto donde se evalúa: El **punto de decisión**, que para ambos casos está situado en el centro superior del pixel i+1, cuya coordenada es $(x_i+1, y_i+\frac{1}{2})$
 
 (Dibujo)  
 
