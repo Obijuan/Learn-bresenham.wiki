@@ -1673,7 +1673,7 @@ Dados dos píxeles situados en las columnas $x_i$ y $x_i + 1$, sólo tenemos **2
 * **Caso recto**: Los píxeles están en la misma horizontal. Su cordenada *y* es la misma: $y_i$
 * **Caso inclinado**: El pixel en $x_i + 1$ está un pixel más arriba que el pixel i. Su cordenada y es ahora $y_i + 1$
 
-(Dibujo)
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-02-img01-explicacion.svg)  
 
 🚧 TODO 🚧
 * Incorporar punto inicial x0,y0 diferente del origen
