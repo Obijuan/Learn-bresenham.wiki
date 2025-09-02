@@ -1709,7 +1709,23 @@ Comprobamos que en ambos casos, el cálculo de $D_{i+1}$ es fácil. Las operacio
 
 ## Demostración de los valores para ΔD
 
+Antes de presentar el algoritmo final, vamos a explicar cómo se han obtenido los valores de ΔD que usamos para calcular $$D_{i+1}$$
 
+Esto lo hacemos aplicando directamente la fórmula de la definición de $D_i$. El incremento, a partir de esta fórmula se calcula así:
+
+$$ΔD=D_{i+1} - D_{i}$$
+
+Si nos fijamos en el dibujo anterior de los dos casos, el punto de decisión de $D_{i}$ es el mismo para ambos casos. Su valor es el que ya conocemos:
+
+$$D_i = 2F(x_i+1, y_i + \frac{1}{2}) = -2y_f.(x_i+1) + xf.(2y_i + 1)$$
+
+Ahora calculamos $D_{i+1}$ para los dos casos, de manera separada. Se diferencian en que se evalúa F en diferentes puntos de decisión
+
+* **Caso Recto**:  Punto de decisión: $(x_i +2, y_i + \frac{1}{2})$
+
+$$D_{i+1} = 2F(x_i +2, y_i + \frac{1}{2}) = -2y_f(x_i + 2) + x_f(2y_i + 1)$$
+
+$$ΔD=-2y_f(x_i + 2) + x_f(2y_i + 1) + 2y_f.(x_i+1) - xf.(2y_i + 1) = -2y_f$$ 
 
 🚧 TODO 🚧
 * Incorporar punto inicial x0,y0 diferente del origen
