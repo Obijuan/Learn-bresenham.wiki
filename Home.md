@@ -1679,6 +1679,34 @@ Sabemos cuál de los casos ocurre porque conocemos la "distancia" $D_i$. En un c
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-02-img02-explicacion.svg)  
 
+De forma teórica, $D_i$ se obtiene aplicando la función F en el punto de decisión. Y además lo multiplicamos por 2 para eliminar los números decimales, como hemos visto antes. Esta es su fórmula:
+
+$$D_i = 2F(x_i+1, y_i + \frac{1}{2}) = -2y_f.(x_i+1) + xf.(2y_i + 1)$$
+
+Sin embargo, ahora, el valor de $D_i$ para todos los píxeles NO lo queremos calcular de manera absoluta aplicando esa fórmula, sino de manera **incremental**. Esto hace que los cálculos en cada iteración sean más sencillos, y haya que utilizar menos operaciones
+
+En lo que estamos interesados es en calcular el siguiente valor de D a partir del anterior, que ya estaba calculado. La fórmula es la siguiente:
+
+$$D_i+1 = D_i + ΔD$$
+
+Si conocemos $D_i$ del paso anterior, y conocemos cuando vale ΔD, podemos calcular $D_i+1$.   ¡Ojoj! que $D_i+1$ se puede calcular directamente a partir de su ecuación. Pero lo queremos hacer de esta otra manera para ahorrarnos operaciones
+
+Resulta que el valor ΔD es un número **fijo**, que sólo depende del caso:
+
+* **Caso recto**: $$ΔD = -2y_f$$
+* **Caso inclinado**: $$ΔD = -2y_f + 2x_f$$
+
+En esta figura se muestra gráficamente. El valor $D_i+1$ se ha dibujado con dos vectores, uno apuntando arriba y el otro abajo. Con esto indicamos que todavía NO conocemos el valor de $D_i+1$, y por tanto no sabemos todavía qué pixel encender, si el superior o el inferior. Será uno u otro en función del resultado
+
+(Dibujo)
+
+Vemos que el punto de decisión para calcular $D_i+1$ depende también del caso:
+
+* **Caso recto**: punto de decisión en $(x_i+2, y_i + \frac{1}{2})$
+* **Caso inclinado**: Punto de decisión en $(x_i+2, y_i + \frac{3}{2})$
+
+
+
 🚧 TODO 🚧
 * Incorporar punto inicial x0,y0 diferente del origen
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
