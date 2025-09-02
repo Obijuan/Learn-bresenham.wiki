@@ -1656,6 +1656,9 @@ Y esta es de 5x5:
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-01-img09-pantalla-5x5-linea.png)  
 
+# 2025-09-02
+
+
 
 🚧 TODO 🚧
 * Incorporar punto inicial x0,y0 diferente del origen
