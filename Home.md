@@ -1996,9 +1996,8 @@ mem_refresh()
 
 Este es el resultado:
 
-```
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img01-octante1-x0-y0.svg)  
 
-```
 
 
 🚧 TODO 🚧
