@@ -1891,10 +1891,18 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-02-img04-resultado-algoritmo.png)  
 
+# 2025-09-03
+
+Voy a seguir avanzando con bresenham. Voy a añadir el punto inicial (x0,y0), porque de momento la línea tiene que partir del origen
+
+## Linea en 1er octante en cualquier punto
+
+
+
 
 🚧 TODO 🚧
-* Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Incorporar punto inicial x0,y0 diferente del origen
+* Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
  
