@@ -1998,6 +1998,62 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img01-octante1-x0-y0.svg)  
 
+## Algoritmo completo
+
+El siguiente paso es extender al algoritmo al segundo octante. He creado la función **bresenham_gen_basic(x0, y0, xf, yf)** que encapsula el algoritmo del primer octante. Pero NO dibuja, sino que devuelve el pixel actual a la función que lo llama. Es un **generador**
+
+```python
+# ----------------------------------------------------
+# -- Calcula el siguiente punto de la linea
+# -- La linea tiene que estar en el primer octante
+# --
+# -- Devuelve: El punto calculado
+# -----------------------------------------------------
+def bresenham_gen_basic(x0, y0, xf, yf):
+
+    # -- Valor inicial para y
+    y = y0
+
+    # -- Distancia en x
+    dx = xf - x0
+
+    # -- Distancia en y
+    dy = yf - y0
+
+    # -- Valor inicial de D, para decidir que pixel
+    # -- encendemos en la columna siguiente: el de arriba
+    # -- o el de abajo
+    D = dx - 2*dy
+
+    # -- Recorrer todos los pixeles
+    for x in range(x0, xf):
+
+        # -- Dibujar pixel actual
+        yield (x, y)
+
+        # -- El pixel está por debajo de la linea --> la línea
+        # -- está hacia arriba:  Incrementamos 'y' para ir hacia ella
+        # -- y calculamos el nuevo D
+        if D < 0:  # -- Caso Inclinado
+            y = y + 1
+            D = D + 2*dx - 2*dy
+
+        else:
+            # -- Caso recto
+            # -- La y NO se incrementa
+            # -- Calcular el siguiente D
+            D = D - 2*dy
+
+    # -- Dibujar el punto final
+    yield (xf, yf)
+```
+
+Para dibujar una línea del segundo octante, partimos de los dos puntos (x0, y0), y (xf, yf). Por ejemplo, queremos trazar una línea entre los puntos (1,2) y (2,4) 
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img03-algorithm-full-1.svg)  
+
+Lo que hacemos es **transponer** los puntos, obteniendo (2,1) y (4,2):
+
 
 
 🚧 TODO 🚧
