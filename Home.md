@@ -2064,6 +2064,61 @@ y se vuelven a transponer para que estén en el segundo octante
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img06-algorithm-full-4.svg)  
 
+Con esta tenemos una segunda función que ya dibuja lineas del primer cuadrante (octante 1 y 2):
+
+
+
+```python
+# ----------------------------------------------
+# - Calcula el siguiente punto de la linea
+# - La linea tiene que estar en el PRIMER CUADRANTE
+# --------------------------------------------------
+def bresenham_gen_c1(x0, y0, xf, yf):
+
+    dx = xf - x0
+    dy = yf - y0
+
+    # -- Crear el generador Basico, segun el caso
+    if dy > dx:
+        # -- Segundo octante
+        # -- Se transpone la linea para que este en el
+        # -- primer octante
+        pixel = bresenham_gen_basic(y0, x0, yf, xf)
+    else:
+        # -- Primer octante
+        # -- Se llama directamente al algoritmo basico
+        # -- no se nececista hacer ninguna transformacion
+        pixel = bresenham_gen_basic(x0, y0, xf, yf)
+
+    while True:
+        try:
+            # -- Obtener el punt
+            if dy > dx:
+                # -- Segundo octante
+
+                # -- Obtener el punto y deshacer la
+                # -- transposicion para que este en el segundo
+                # -- octante (ya que se habia calcula para el primero)
+                y, x = next(pixel)
+
+            else:
+                # -- Primer octante
+                # -- No hay que aplicar ninguna transformacion al punto
+                # -- obtenido
+                x, y = next(pixel)
+        except StopIteration:
+            return
+
+        # -- Devolver el punto calculado
+        yield (x, y)
+```
+
+El código no está optimizado. Lo que se quiere resaltar son las ideas
+
+Para dibujar las líneas del segundo cuadrante se parte del los puntos $(x_0, y0)$ y $(x_f, y_f)$, que están en ese cuadrante y se llama a la función que dibuja lineas del primer cuadrante pasándole los puntos $(-x_0,y0)$ y $(-x_f, y_f)$
+
+(Dibujo)
+
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
