@@ -1897,11 +1897,111 @@ Voy a seguir avanzando con bresenham. Voy a añadir el punto inicial (x0,y0), po
 
 ## Linea en 1er octante en cualquier punto
 
+Esto es bastante fácil. Basta con calcular la distancia en X e Y, que se definen como:
 
+* $Dx = xf - x0$
+* $Dy = yf - y0$
+
+Donde $(x0, y0)$ es el punto inicial y $(x_f, y_f)$ el punto final
+
+La distancia (D) ahora se calcula con estas ecuaciones:
+
+* **Distancia inicial**: $D_0 = dx - 2*dy$
+* **Incremento de distancia**: 
+  * **Caso inclinado**: $D_i = 2*dx - 2*dy$
+  * **Caso recto**: $D_R = - 2*dy$
+
+El algoritmo está implementado en este fichero
+
+* **Fichero**: 2025-09-03-Ej01-algoritmo-oct1-x0y0.py
+
+Sólo pongo el fragmento del algoritmo:
+
+```python
+# ----------------------------------------------------
+# - Dibujar una linea desde (x0,y0) hasta (xf, yf)
+# - Linea en el 1er octante
+# ----------------------------------------------------
+def draw_line(x0, y0, xf, yf):
+
+    # -- Valor inicial para y
+    y = y0
+
+    # -- Distancia en x
+    dx = xf - x0
+
+    # -- Distancia en y
+    dy = yf - y0
+
+    # -- Valor inicial de D, para decidir que pixel
+    # -- encendemos en la columna siguiente: el de arriba
+    # -- o el de abajo
+    D = dx - 2*dy
+
+    # -- Recorrer todos los pixeles
+    for x in range(x0, xf):
+
+        # -- Dibujar pixel actual
+        plot(x, y)
+
+        # -- El pixel está por debajo de la linea --> la línea
+        # -- está hacia arriba:  Incrementamos 'y' para ir hacia ella
+        # -- y calculamos el nuevo D
+        if D < 0:  # -- Caso Inclinado
+            y = y + 1
+            D = D + 2*dx - 2*dy
+
+        else:
+            # -- Caso recto
+            # -- La y NO se incrementa
+            # -- Calcular el siguiente D
+            D = D - 2*dy
+
+    # -- Dibujar el punto final
+    plot(xf, yf)
+```
+
+Este es el programa principal:
+
+```python
+# -----------
+# -- MAIN
+# -----------
+
+x, y = 5, 4
+clear()
+draw_line(x, y, x+5, y+0)
+mem_refresh()
+
+clear()
+draw_line(x, y, x+5, y+1)
+mem_refresh()
+
+clear()
+draw_line(x, y, x+5, y+2)
+mem_refresh()
+
+clear()
+draw_line(x, y, x+5, y+3)
+mem_refresh()
+
+clear()
+draw_line(x, y, x+5, y+4)
+mem_refresh()
+
+clear()
+draw_line(x, y, x+5, y+5)
+mem_refresh()
+```
+
+Este es el resultado:
+
+```
+
+```
 
 
 🚧 TODO 🚧
-* Incorporar punto inicial x0,y0 diferente del origen
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
 * Algoritmo más optimizado, basado en incrementos, en vez de calcular la distancia total
