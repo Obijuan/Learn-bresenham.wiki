@@ -2058,11 +2058,11 @@ Lo que hacemos es **transponer** los puntos, obteniendo (2,1) y (4,2):
 
 Ahora ya están en el primer octante. Llamando a la función se calculan los puntos de la línea, uno a uno, 
 
-![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img04-algorithm-full-2.svg)  
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img05-algorithm-full-3.svg)  
 
 y se vuelven a transponer para que estén en el segundo octante
 
-![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img04-algorithm-full-2.svg)  
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img06-algorithm-full-4.svg)  
 
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
