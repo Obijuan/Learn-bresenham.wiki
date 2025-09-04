@@ -2129,7 +2129,7 @@ Los puntos están en el primer cuadrante, por lo que ya tenemos una función que
 
 Como último paso volvemos a cambiar el signo de la coordenada x de los puntos obtenidos para llevarlos al segundo cuadrante
 
-
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img10-algorithm-full-8.svg)  
 
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
