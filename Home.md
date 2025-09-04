@@ -2194,7 +2194,52 @@ El extremo se mueve recorriendo un cuadrado
 
 ## Algoritmo final optimizado
 
+Esta es la versión optimizada que vale para todos los cuadrantes:
 
+```python
+# -------------------------------------------------------
+# -- Dibujar una linea desde (x0,y0) hasta (x1, y1)
+# -- Algoritmo de bresenham optimizado
+# -- valido para todos los cuadrantes
+# -------------------------------------------------------
+def draw_line2(x0, y0, x1, y1):
+
+    # -- Distancia en x
+    dx = abs(x1 - x0)
+
+    # -- Incremento en eje x
+    sx = 1 if x0 < x1 else -1
+
+    # -- Distancia en y
+    dy = -abs(y1 - y0)
+
+    # -- Incremento en eje y
+    sy = 1 if y0 < y1 else -1
+
+    # -- Error: Distancia del siguiente pixel a la linea
+    error = dx + dy
+
+    while True:
+        plot(x0, y0)
+        print("\x1b[2J\x1b[H")
+        mem_refresh()
+
+        e2 = 2 * error
+
+        if e2 >= dy:
+            if x0 == x1:
+                break
+            error = error + dy
+            x0 = x0 + sx
+
+        if e2 <= dx:
+            if y0 == y1:
+                break
+            error = error + dx
+            y0 = y0 + sy
+```
+
+Es la versión que voy a utilizar a partir de ahora
 
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
