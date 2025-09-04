@@ -2115,7 +2115,11 @@ def bresenham_gen_c1(x0, y0, xf, yf):
 
 El código no está optimizado. Lo que se quiere resaltar son las ideas
 
-Para dibujar las líneas del segundo cuadrante se parte del los puntos $(x_0, y0)$ y $(x_f, y_f)$, que están en ese cuadrante y se llama a la función que dibuja lineas del primer cuadrante pasándole los puntos $(-x_0,y0)$ y $(-x_f, y_f)$
+Para dibujar las líneas del segundo cuadrante se parte del los puntos $(x_0, y0)$ y $(x_f, y_f)$, que están en ese cuadrante. Por ejemplo los puntos (3,2) y (2,4)
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img07-algorithm-full-5.svg)  
+
+y se llama a la función que dibuja lineas del primer cuadrante pasándole los puntos $(-x_0,y0)$ y $(-x_f, y_f)$: (-3,2) y (-2,4)
 
 (Dibujo)
 
