@@ -2125,6 +2125,10 @@ y se llama a la función que dibuja lineas del primer cuadrante pasándole los p
 
 Los puntos están en el primer cuadrante, por lo que ya tenemos una función que los dibuja
 
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img09-algorithm-full-7.svg)  
+
+Como último paso volvemos a cambiar el signo de la coordenada x de los puntos obtenidos para llevarlos al segundo cuadrante
+
 
 
 🚧 TODO 🚧
