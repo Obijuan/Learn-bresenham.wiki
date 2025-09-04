@@ -2190,6 +2190,10 @@ Aquí se muestra la animación:
 
 El extremo se mueve recorriendo un cuadrado
 
+## Algoritmo final optimizado
+
+
+
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
