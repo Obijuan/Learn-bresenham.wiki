@@ -2190,6 +2190,8 @@ Aquí se muestra la animación:
 
 El extremo se mueve recorriendo un cuadrado
 
+# 2025-09-04
+
 ## Algoritmo final optimizado
 
 
