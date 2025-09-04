@@ -2121,7 +2121,11 @@ Para dibujar las líneas del segundo cuadrante se parte del los puntos $(x_0, y0
 
 y se llama a la función que dibuja lineas del primer cuadrante pasándole los puntos $(-x_0,y0)$ y $(-x_f, y_f)$: (-3,2) y (-2,4)
 
-(Dibujo)
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img08-algorithm-full-6.svg)  
+
+Los puntos están en el primer cuadrante, por lo que ya tenemos una función que los dibuja
+
+
 
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
