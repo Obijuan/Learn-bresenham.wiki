@@ -2184,6 +2184,11 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img02-algorithm-full.svg)  
 
+Aquí se muestra la animación:
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img11-algorithm-full-8.gif)  
+
+El extremo se mueve recorriendo un cuadrado
 
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
