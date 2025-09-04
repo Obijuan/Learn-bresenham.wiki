@@ -2131,6 +2131,60 @@ Como último paso volvemos a cambiar el signo de la coordenada x de los puntos o
 
 ![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img10-algorithm-full-8.svg)  
 
+Por último, si el punto está en el semiplano inferior (cuadrantes tercero o cuarto) se aplica la transformación (x, -y).
+
+Esta es la función final para dibujar la línea:
+
+```python
+# -----------------------------------------
+# - Dibujar una linea entre dos puntos
+# - La linea puede tener cualquier orientacion
+# - Todos los valores de entrada deben cumplir
+# - que sean >= 0  (no admite numeros negativos)
+# - porque la pantalla solo tiene coordenadas positivas
+# -----------------------------------------
+def draw_line(x0, y0, xf, yf):
+
+    dx = xf - x0
+    dy = yf - y0
+
+    if dx >= 0 and dy >= 0:
+        # -- Primer cuadrante
+        pixel = bresenham_gen_c1(x0, y0, xf, yf)
+
+    elif dx >= 0 and dy <= 0:
+        # -- Cuarto cuadrante
+        pixel = bresenham_gen_c1(x0, -y0, xf, -yf)
+
+    elif dx <= 0 and dy >= 0:
+        # -- Segundo cuadrante
+        pixel = bresenham_gen_c1(-x0, y0, -xf, yf)
+
+    else:
+        # -- Tercer cuadrante
+        pixel = bresenham_gen_c1(-x0, -y0, -xf, -yf)
+
+    while True:
+        try:
+            x, y = next(pixel)
+        except StopIteration:
+            return
+
+        if dx >= 0 and dy >= 0:
+            plot(x, y)
+        elif dx >= 0 and dy <= 0:
+            plot(x, -y)
+        elif dx <= 0 and dy >= 0:
+            plot(-x, y)
+        else:
+            plot(-x, -y)
+```
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-bresenham/blob/main/Wiki/Log/Images/2025-09-03-img02-algorithm-full.svg)  
+
+
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
