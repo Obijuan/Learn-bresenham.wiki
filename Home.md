@@ -2241,6 +2241,12 @@ def draw_line2(x0, y0, x1, y1):
 
 Es la versión que voy a utilizar a partir de ahora
 
+# 2025-09-04
+
+## Algoritmo de bresenham completo para renderizado
+
+
+
 🚧 TODO 🚧
 * Simular una versión rasterizada del algoritmo de bresenham, pero usando incrementos en vez de la ecuación final
 * Implementar el resto de octantes, para dibujar cualquier linea en cualquier dirección!
